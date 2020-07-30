@@ -17,11 +17,11 @@
 - 이런 상황은 철학자가 죽으면 끝난다.
 - 각 프로그램은 동일한 옵션을 가지고 있어야한다.
     - number_of_philophers: 철학자와 포크의 개수
-    - time_to_die: 철학자가 마지막 식사를 마치고 다음 식사를 마치기 전에 'time_to_die' milliseconds만큼 시간이 지나거나, 시뮬레이션을 시작하고 'time_to_die' milliseconds만큼 시간이 지나면, 철학자는 죽는다.
+    - time_to_die: 철학자가 마지막 식사를 마치고 다음 식사를 마치기 전에 'time_to_die' milliseconds만큼 시간이 지나거나, 시뮬레이션을 시작하고 그냥 'time_to_die' milliseconds만큼 시간이 지나면, 철학자는 죽는다.
     - time_to_eat: 철학자가 먹기 시작하고 마치는데 걸리는 시간. 먹는 동안 철학자는 두개의 포크를 쥐고 있다. milliseconds 단위.
     - time_to_sleep: 철학자가 수면을 시작하고 마치는데 걸리는 시간. millisecond 단위.
     - [number_of_times_each_philosopher_must_eat]: 이 옵션인자는 선택적으로 주어진다. 만약 모든 철학자가 적어도 'number_of_times_each_philosopher_must_eat'시간만큼 먹었다면 시뮬레이션은 멈춘다. 만약 이 옵션이 설정되지 않았다면, 시뮬레이션은 철학자가 죽을 때에만 끝난다.
-- 각 철학자는 1명에서 'number_of_philosophers'명만큼 존재한다.
+- 각 철학자는 1에서 'number_of_philosophers'까지의 번호를 받는다.
 - 1번 철학자는 'number_of_philosophers'번 철학자 다음에 앉아있다. N번째 철학자는 N-1번째 철학자와 N+1번째 철학자 사이에 있다.
 - 철학자의 상태변화는 하단과 같이 적혀져야한다. 이 때 'X'는 철학자의 번호로, 'timestamp_in_ms'는 milliseconds로 표현된 current timestamp로 갈음되어야한다.
     - timestamp_in_ms X has taken a fork
