@@ -3,5 +3,5 @@
 Projects
 ----
 ### 5 circle
-  - [Philosopher]()
+  - [Philosopher](https://github.com/humblEgo/42_cursus/wiki/Philosopher)
   - [CPP Modules]()
