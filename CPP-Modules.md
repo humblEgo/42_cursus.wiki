@@ -1,6 +1,6 @@
 # C++
 
-- [기초지식]()
+- [기초지식](https://github.com/humblEgo/42_cursus/wiki/CPP-Modules#%EA%B5%AC%EC%A1%B0%EC%B2%B4-vs-%ED%81%B4%EB%9E%98%EC%8A%A4)
 - [CPP Module00]()
 
 ----
