@@ -12,9 +12,9 @@
 - [CPP Module03](https://github.com/humblEgo/42_cursus/wiki/CPP-Modules#cpp-module03)
 - [CPP Module04](https://github.com/humblEgo/42_cursus/wiki/CPP-Modules#cpp-module-04)
 - [CPP Module05](https://github.com/humblEgo/42_cursus/wiki/CPP-Modules#cpp-module-05)
-- [CPP Module_06]()
-- [CPP Module_07]()
-- [CPP Module_08]()
+- [CPP Module06](https://github.com/humblEgo/42_cursus/wiki/CPP-Modules#cpp-module-06)
+- [CPP Module07](https://github.com/humblEgo/42_cursus/wiki/CPP-Modules#cpp-module07)
+- [CPP Module08](https://github.com/humblEgo/42_cursus/wiki/CPP-Modules#cpp_module08)
 
 
 ## 구조체 vs 클래스
